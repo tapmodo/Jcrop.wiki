@@ -18,7 +18,7 @@ Here you'll find the documentation for Jcrop itself. This guide assumes that you
 
 In the page <head> you'll need to load the requisite files. That includes:
 
-* jQuery library
+* [jQuery library](https://jquery.com/download/)
 * Jcrop Javascript
 * Jcrop CSS stylesheet
 
@@ -92,7 +92,7 @@ Attach event handlers like this:
 ```
 This is a conventional jQuery syntax. Note that the last property does not have a comma following (also applies if there is only one property specified). Also be sure to leave off parenthesis on callback functions (you're referring to the named function, not calling it).
 
-(See the simple event handler demo)[http://deepliquid.com/projects/Jcrop/demos/tutorial2.html]
+[See the simple event handler demo](http://deepliquid.com/projects/Jcrop/demos/tutorial2.html)
 
 ##Setting Options
 
