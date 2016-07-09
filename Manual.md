@@ -12,7 +12,7 @@ Here you'll find the documentation for Jcrop itself. This guide assumes that you
 
 ## Getting Started
 
-* (Download the current version of Jcrop)[https://github.com/tapmodo/Jcrop/releases]
+* [Download the current version of Jcrop](https://github.com/tapmodo/Jcrop/releases)
 * Place the files on your web server so you can request them from your page
 * You also must have jQuery installed and included!
 
